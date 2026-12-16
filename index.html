@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sırt arşivi</title>
-<meta name="claude:search" content="Süper Lig ve 1. Lig formalarının arka yüzlerini 2009'dan bugüne toplayan bir forma arşivi. Aynı boyuttaki formalar satır satır dizilir; bir satır sola, bir satır sağa kayar. Alttaki sezon çizelgesinden aralık seçilir, lig süzülür, bir formaya tıklayınca bilgileri açılır; sonda arşivin dayandığı bildiri özetlenir ve ekip formalarıyla tanıtılır. Beyaz zemin, ince siyah çizgiler ve büyük harfli grotesk yazıyla kurulu sade bir arayüz. Football shirt back archive, kit typography, Arial dönemi, timeline filter.">
+<meta name="claude:search" content="Süper Lig ve 1. Lig formalarının arka yüzlerini 2009'dan bugüne toplayan bir forma arşivi. Aynı boyuttaki formalar satır satır dizilir; bir satır sola, bir satır sağa kayar. Alttaki sezon çizelgesinden aralık seçilir, lig süzülür, bir formaya tıklayınca bilgileri açılır. Beyaz zemin, ince siyah çizgiler ve büyük harfli grotesk yazıyla kurulu sade bir arayüz. Football shirt back archive, kit typography, Arial dönemi, timeline filter.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Big+Shoulders+Display:wght@800&family=Chakra+Petch:wght@700&family=Graduate&family=Inter+Tight:wght@400;500&family=Oswald:wght@600&family=Russo+One&family=Saira+Extra+Condensed:wght@700&family=Squada+One&family=Teko:wght@600&display=swap" rel="stylesheet">
@@ -74,21 +74,6 @@ main{border-top:var(--rule)}
 .col.in b{color:var(--ink)}
 .col[aria-pressed="true"]::before{content:none}
 
-/* ---------- bildiri + ekip ---------- */
-.prose{border-top:var(--rule);padding:10px 0 44px;max-width:62ch;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-.prose p{margin:0}
-.prose p + p{text-indent:1.4em}
-.span2{grid-column:span 2}
-.asis{text-transform:none}
-.team{padding:0 var(--gut) 20px;margin-top:70px}
-.team:last-of-type{padding-bottom:70px}
-.crew{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--rule)}
-.member{margin:10px 0 0;padding:0 12px 4px;border-left:var(--rule);text-transform:uppercase;min-width:0}
-.member:first-child{border-left:0;padding-left:0}
-.member svg{width:100%;max-width:260px;display:block;margin:6px auto 14px;overflow:visible}
-.member figcaption{overflow-wrap:anywhere}
-.member figcaption span{display:block;color:var(--muted)}
-
 /* ---------- forma föyü ---------- */
 dialog{border:var(--rule);border-radius:0;padding:var(--gut);background:var(--paper);color:var(--ink);width:min(900px,calc(100vw - 20px));max-height:calc(100dvh - 20px);overflow:auto}
 dialog::backdrop{background:rgba(0,0,0,.82)}
@@ -110,8 +95,6 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
 @media (max-width:720px){
   body{font-size:14px}
   .dgrid{grid-template-columns:1fr}
-  .crew{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
-  .member:nth-child(odd){border-left:0;padding-left:0}
   .sheet{padding:14px 18% 6px}
   .col{height:40px}
   .col b{font-size:8.5px}
@@ -142,8 +125,8 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
   <div class="trow">
     <span>Dizilim</span>
     <button id="shuffle">Karıştır</button>
-    <a href="#bildiri">Bildiri ↓</a>
-    <a href="#ekip">Ekip ↓</a>
+    <span></span>
+    <span></span>
   </div>
 </header>
 
@@ -165,26 +148,6 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
     <button class="era club" data-from="16" data-to="17" title="2025–26 →">Kulüp fontu</button>
   </div>
   <div class="cols" id="cols" title="Sezona tıkla, aralık için sürükle"></div>
-</section>
-
-<section class="team" id="bildiri" aria-labelledby="bildiri-h">
-  <h2 class="line" id="bildiri-h">Bildiri</h2>
-  <p class="line tall">Arial'dan kulüp fontuna</p>
-  <div class="prose">
-    <p>Bu arşiv, ICDHS 15 için hazırladığımız bildirinin görsel eşlikçisi. Bildiri, forma sırtındaki isim ve numaraların yalnızca tasarım kararlarıyla değil, okunabilirlik, ölçü, renk ve onay kurallarıyla, üretim ve baskı sistemleriyle biçimlendiğini Türkiye örneği üzerinden inceliyor. TFF, 11 Temmuz 2012'de aldığı kararla 2013–14 sezonundan itibaren ilk iki profesyonel ligde numaraların ve büyük harfli oyuncu isimlerinin Arial ile yazılmasını zorunlu kıldı. Farklı tarihleri, şehirleri ve renkleri olan kulüplerin sırtı on yılı aşkın bir süre tek bir yazı tipine bağlandı. 31 Temmuz 2025'te bu şart kaldırıldı; kulüpler artık, okunabilir olması ve federasyonun önceden onaylaması koşuluyla kendi yazı tiplerini seçebiliyor.</p>
-    <p>Zorunluluk sürerken taraftarlar sosyal medyada #ArialFontİstemiyoruz ve #ArialOut etiketleriyle kulüpler üstü bir kampanya yürüttü. Bildiri, 2009–2025 arasındaki düzenleme çerçevesini UEFA, Premier League ve Serie A'daki modellerle birlikte ele alıyor ve tasarımcı olmayan taraftarların hem merkezi düzenlemeye hem de varsayılan bir yazı tipinin estetiğine nasıl itiraz ettiğini belgeliyor. Sıradan bir üretim standardı böylece kamusal bir tartışma konusuna, tipografi de taraftarların kulüplerinin görsel kimliğine sahip çıktığı bir alana dönüşüyor.</p>
-  </div>
-  <div class="trow three"><span>Başlık</span><span class="span2 asis" lang="en">From Arial to Club Type: The Regulation and Contestation of Football Shirt Typography in Türkiye</span></div>
-  <div class="trow three"><span>Konferans</span><span lang="en">ICDHS 15: Trajectories of Production</span><span lang="en">SDU Kolding, 2027</span></div>
-  <div class="trow three"><span>11.07.2012</span><span>TFF Sportif Ekipman Talimatı</span><span>Arial kararı</span></div>
-  <div class="trow three"><span>2013–14</span><span>Zorunluluk başlıyor</span><span>Süper Lig + 1. Lig</span></div>
-  <div class="trow three"><span>31.07.2025</span><span>Talimat değişikliği</span><span>Kulüp fontu serbest</span></div>
-  <div class="trow three"><span>Kampanya</span><span class="asis">#ArialFontİstemiyoruz</span><span class="asis">#ArialOut</span></div>
-</section>
-
-<section class="team" id="ekip" aria-labelledby="ekip-h">
-  <h2 class="line tall" id="ekip-h">Ekip</h2>
-  <div class="crew" id="crew"></div>
 </section>
 
 <dialog id="dlg" aria-labelledby="d-title">
@@ -323,7 +286,7 @@ function kitSVG(k){
   var f=k.font, fam=' font-family="'+f[0]+(f===ARIAL?'':",'Arial Narrow',Arial,sans-serif")+'" font-weight="'+f[2]+'" text-anchor="middle"';
   var ns=21*f[3], nameW=k.name.length*ns*.62, fit=nameW>118?' textLength="118" lengthAdjust="spacingAndGlyphs"':'';
   s+='<text x="150" y="102"'+fam+' font-size="'+ns.toFixed(1)+'" letter-spacing="1" fill="'+fill+'"'+(stroke?stroke+' stroke-width="2.6"':'')+fit+'>'+esc(k.name)+'</text>';
-  s+='<text x="150" y="212"'+fam+' font-size="'+(112*f[3]).toFixed(0)+'" fill="'+fill+'"'+(stroke?stroke+' stroke-width="7"':'')+'>'+k.num+(k.half?'<tspan font-size="'+(48*f[3]).toFixed(0)+'">.5</tspan>':'')+'</text>';
+  s+='<text x="150" y="212"'+fam+' font-size="'+(112*f[3]).toFixed(0)+'" fill="'+fill+'"'+(stroke?stroke+' stroke-width="7"':'')+'>'+k.num+'</text>';
   return s+'</svg>';
 }
 
@@ -449,17 +412,6 @@ document.getElementById("next").addEventListener("click",function(){step(1)});
 document.getElementById("close").addEventListener("click",function(){dlg.close()});
 dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
 dlg.addEventListener("keydown",function(e){if(e.key==="ArrowRight")step(1);else if(e.key==="ArrowLeft")step(-1)});
-
-/* ---------- ekip ---------- */
-[["Manisaspor","Gelmez, K.","GELMEZ",45,"#15171a","#ffffff","plain",ARIAL],
- ["Karşıyaka","Özturan, E.","ÖZTURAN",35,"#0d8f49","#c9202c","halves",ARIAL,true],
- ["Göztepe","Yılmaz, O.","YILMAZ",35,"#f5c211","#c81f2b","stripes",ARIAL],
- ["Orduspor","Bekiroğlu, Y.","BEKİROĞLU",52,"#5c2d86","#ffffff","stripes",ARIAL]
-].forEach(function(m,i){
-  var f=document.createElement("figure"); f.className="member";
-  f.innerHTML=kitSVG({c1:m[4],c2:m[5],style:m[6],panel:i===0,name:m[2],num:m[3],font:m[7],half:m[8]})+'<figcaption>'+esc(m[1])+'<span>'+esc(m[0])+' '+m[3]+(m[8]?'.5':'')+'</span></figcaption>';
-  document.getElementById("crew").appendChild(f);
-});
 
 shuffle(); apply();
 })();
